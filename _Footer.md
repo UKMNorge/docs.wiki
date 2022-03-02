@@ -1,0 +1,1 @@
+Kontakt support om du trenger hjelp!

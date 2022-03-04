@@ -1,5 +1,10 @@
 ### Velkommen til UKM Dokumentasjon Base (UDB)
 
+
+
+Velg **UKM Repositories** på høyre siden for å gå til dokumentasjon for en repo
+
+***
 ### Hvordan leter man etter noe?
 ![Let etter noe](https://github.com/UKMNorge/docs/blob/main/img/how-to-search-wiki.gif)
 

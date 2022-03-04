@@ -3,5 +3,5 @@
 ### Hvordan leter man etter noe?
 ![Let etter noe](https://github.com/UKMNorge/docs/blob/main/img/how-to-search-wiki.gif)
 
-### Hvordan man lenker en Git repo på UKM Dokumentasjon base?
+### Hvordan man lenker en Git repo på UDB?
 ![Hvordan lenkes en repo](https://github.com/UKMNorge/docs/blob/main/img/how-to-document.jpg)

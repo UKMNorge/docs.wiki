@@ -2,7 +2,7 @@
 
 
 
-Velg **UKM Repositories** på høyre siden for å gå til dokumentasjon for en repo
+Velg en REPO fra **UKM Repositories** på høyre siden for å gå til dokumentasjon
 
 ***
 ### Hvordan leter man etter noe?

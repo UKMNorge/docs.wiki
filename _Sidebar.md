@@ -7,3 +7,4 @@
 * [Wordpress](https://github.com/UKMNorge/UKMapi/tree/master/Wordpress)
 * [Delta (påmeldingssystemet)](https://github.com/UKMNorge/UKMdelta)
 * [Servere - Vagrant](https://github.com/UKMNorge/servere)
+* [SPA (Single Page Application)](https://github.com/UKMNorge/UKMSPA)

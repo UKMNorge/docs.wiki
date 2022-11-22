@@ -5,6 +5,6 @@
 * [UKMfestivalen](https://github.com/UKMNorge/UKMfestivalen/wiki)
 * [UKMrapporter](https://github.com/UKMNorge/UKMrapporter/wiki)
 * [Wordpress](https://github.com/UKMNorge/UKMapi/tree/master/Wordpress)
-* [Delta (påmeldingssystemet)](https://github.com/UKMNorge/UKMdelta)
+* [Delta V5 (påmeldingssystemet)](https://github.com/UKMNorge/DeltaV5)
 * [Servere - Vagrant](https://github.com/UKMNorge/servere)
 * [SPA (Single Page Application)](https://github.com/UKMNorge/UKMSPA)

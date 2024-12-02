@@ -11,3 +11,4 @@
 * [UKMvideo](https://github.com/UKMNorge/UKMvideo)
 * [UKM Klient](https://github.com/UKMNorge/client-blueprint-vue3)
 * [UKM Vue komponenter](https://github.com/UKMNorge/ukm-components-vue3)
+* [OpenID Connect Server - Arrangørsystemet](https://github.com/UKMNorge/openidconnectarr-sys/)
